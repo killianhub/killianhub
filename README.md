@@ -12,13 +12,16 @@
 
 <h2 align="center">About Me</h2>
 
-<p align="center">
-  I am an engineering student at <b>CESI Ecole d'Ingénieur</b> based in <b>Nantes, France</b>, specializing in <br />
-  <b>Data Science, Artificial Intelligence, and Project Management</b>.
+<p align="justify">
+Ingénieur spécialisé en Data Science, Intelligence Artificielle et Gestion de Projet, basé à Nantes, en France.<br>
+Issu d’un solide parcours technique, je m’intéresse à la manière dont les données, les logiciels et des projets bien structurés peuvent résoudre des problématiques concrètes. Au cours de mes expériences académiques et professionnelles, j’ai travaillé à la fois sur des applications full-stack et sur des systèmes orientés données (ETL, Data Warehousing), ce qui me permet d’avoir une vision globale des projets, de la conception jusqu’au déploiement.
 </p>
 
-<p align="center">
-  Coming from a strong technical background, I focus on how <b>data, software, and well-structured projects</b> can solve real-world problems. Throughout my studies and professional experiences, I have worked on both <b>full-stack applications</b> and <b>data-oriented systems</b> (ETL, Data Warehousing), allowing me to understand projects from design to deployment.
+<br>
+
+<p align="justify">
+Engineer specialized in Data Science, Artificial Intelligence, and Project Management, based in Nantes, France.<br>
+Coming from a strong technical background, I focus on how data, software, and well-structured projects can solve real-world problems. Throughout my academic and professional experiences, I have worked on both full-stack applications and data-oriented systems (ETL, Data Warehousing), allowing me to understand projects from design to deployment.
 </p>
 
 ---
